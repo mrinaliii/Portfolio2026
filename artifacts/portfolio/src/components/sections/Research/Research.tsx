@@ -13,22 +13,22 @@ interface ResearchItem {
 
 const RESEARCH_ITEMS: ResearchItem[] = [
   {
-    label: 'ACCEPTED PATENT',
+    label: 'PUBLISHED PATENT',
     heading:
       'Real-Time Multimodal Adaptive Hindi-English Communication System with Affective Intelligence',
     body: 'An AI-powered multimodal communication system that combines emotion recognition, adaptive machine translation, speech synthesis, and privacy-preserving intelligence to enable context-aware, emotionally expressive Hindi–English conversations in real time.',
   },
   {
-    label: 'RESEARCH PAPER',
+    label: 'PUBLISHED PATENT',
     heading:
-      'Audio Deepfake Detection via Multi-Domain Feature Fusion with Explainability and Uncertainty Quantification',
-    meta: 'Submitted to International Journal of Machine Learning and Cybernetics (Springer) · Under Review',
-    body: 'A deep learning framework for audio deepfake detection that combines multi-domain feature fusion, explainable AI, and uncertainty quantification to deliver reliable, interpretable, and confidence-aware forensic analysis.',
+      'Influence-Trajectory-Based Poisoning Detection with Multi Estimator Stability and Lineage Fingerprinting',
+    body: 'An AI security system that detects data poisoning and backdoor attacks using influence trajectories, multi-estimator stability analysis, counterfactual quarantine, and recursive lineage fingerprinting for continuous and trustworthy model protection.',
   },
   {
-    label: 'RESEARCH PAPER — IN PROGRESS',
+    label: 'RESEARCH PAPER(UNDER REVIEW)',
     heading: 'Research in Wearable AI & Human Activity Recognition',
-    body: 'Developing a novel AI framework for energy-efficient wearable systems that leverages adaptive sensing, predictive activity recognition, and intelligent resource optimization. Details will be made public upon submission.',
+    meta: 'Submitted to Springer Nature - Discover Internet of Things',
+    body: 'A research paper on an AI framework for energy-efficient wearable systems, leveraging adaptive sensing, predictive activity recognition, and intelligent resource optimization. The manuscript has passed technical checks and is currently with the editor for assessment.',
   },
 ];
 
